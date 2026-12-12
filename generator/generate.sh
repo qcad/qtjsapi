@@ -44,6 +44,9 @@ then
 elif [[ `pwd` == *qcadrhijsapi* ]]
 then
     MODULE="qcadrhi"
+elif [[ `pwd` == *qcadspelljsapi* ]]
+then
+    MODULE="qcadspell"
 fi
 
 echo "Generating module $MODULE"
